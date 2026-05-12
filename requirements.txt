@@ -1,0 +1,28 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+python-dotenv>=1.0.1
+httpx>=0.27.0
+requests>=2.32.3
+
+# PostgreSQL + pgvector
+psycopg2-binary>=2.9.10
+pgvector>=0.3.2
+
+# Documents Word
+python-docx>=1.1.2
+
+# Embeddings multilingues
+sentence-transformers>=3.0.1
+torch>=2.6.0
+
+# OpenAI
+openai>=1.35.3
+
+# Utilitaires
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+python-jose>=3.3.0
+aiofiles>=23.2.1
+
+#pour executer :uvicorn main:app --host 0.0.0.0 --port 8000 --reload
